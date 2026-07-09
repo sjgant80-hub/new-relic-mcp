@@ -1,0 +1,7 @@
+{
+  "name": "new-relic-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for New Relic",
+  "tools": [],
+  "resources": []
+}
